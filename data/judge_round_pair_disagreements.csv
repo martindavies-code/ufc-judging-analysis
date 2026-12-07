@@ -47,7 +47,6 @@ Derek Cleary & Rick Winter,Derek Cleary,Rick Winter,57,10,17.543859649122805
 Chris Lee & Douglas Crosby,Chris Lee,Douglas Crosby,75,13,17.333333333333336
 Glenn Trowbridge & Sal D'Amato,Glenn Trowbridge,Sal D'Amato,139,24,17.26618705035971
 Glenn Trowbridge & Marcos Rosales,Glenn Trowbridge,Marcos Rosales,93,16,17.20430107526882
-David Lethaby & Vito Paolillo,David Lethaby,Vito Paolillo,70,12,17.142857142857142
 Ben Cartlidge & Junichiro Kamijo,Ben Cartlidge,Junichiro Kamijo,35,6,17.142857142857142
 Andy Roberts & Mark Collett,Andy Roberts,Mark Collett,41,7,17.073170731707318
 Patricia Morse Jarman & Sal D'Amato,Patricia Morse Jarman,Sal D'Amato,41,7,17.073170731707318
@@ -60,6 +59,7 @@ Anthony Maness & Chris Lee,Anthony Maness,Chris Lee,48,8,16.666666666666664
 Junichiro Kamijo & Rick Winter,Junichiro Kamijo,Rick Winter,48,8,16.666666666666664
 Chris Lee & Dave Hagen,Chris Lee,Dave Hagen,91,15,16.483516483516482
 Dave Hagen & Derek Cleary,Dave Hagen,Derek Cleary,91,15,16.483516483516482
+David Lethaby & Vito Paolillo,David Lethaby,Vito Paolillo,73,12,16.43835616438356
 Dave Tirelli & Sal D'Amato,Dave Tirelli,Sal D'Amato,140,23,16.428571428571427
 Derek Cleary & Glenn Trowbridge,Derek Cleary,Glenn Trowbridge,92,15,16.304347826086957
 Clemens Werner & Michael Bell,Clemens Werner,Michael Bell,43,7,16.27906976744186
@@ -72,7 +72,6 @@ Derek Cleary & Marcos Rosales,Derek Cleary,Marcos Rosales,101,16,15.841584158415
 Chris Lee & Rick Winter,Chris Lee,Rick Winter,78,12,15.384615384615385
 Chris Lee & Dave Tirelli,Chris Lee,Dave Tirelli,98,15,15.306122448979592
 David Lethaby & Mark Collett,David Lethaby,Mark Collett,98,15,15.306122448979592
-Anders Ohlsson & Vito Paolillo,Anders Ohlsson,Vito Paolillo,59,9,15.254237288135593
 Marcos Rosales & Tony Weeks,Marcos Rosales,Tony Weeks,59,9,15.254237288135593
 Chris Lee & Junichiro Kamijo,Chris Lee,Junichiro Kamijo,231,35,15.151515151515152
 Ben Cartlidge & Vito Paolillo,Ben Cartlidge,Vito Paolillo,93,14,15.053763440860216
@@ -83,6 +82,7 @@ Ben Cartlidge & Paul Sutherland,Ben Cartlidge,Paul Sutherland,81,12,14.814814814
 Ron McCarthy & Tony Weeks,Ron McCarthy,Tony Weeks,75,11,14.666666666666666
 Chris Lee & Marcos Rosales,Chris Lee,Marcos Rosales,82,12,14.634146341463413
 Anthony Maness & Junichiro Kamijo,Anthony Maness,Junichiro Kamijo,48,7,14.583333333333334
+Anders Ohlsson & Vito Paolillo,Anders Ohlsson,Vito Paolillo,62,9,14.516129032258066
 Glenn Trowbridge & Tony Weeks,Glenn Trowbridge,Tony Weeks,84,12,14.285714285714285
 David Therien & Sal D'Amato,David Therien,Sal D'Amato,63,9,14.285714285714285
 Guilherme Bravo & Sal D'Amato,Guilherme Bravo,Sal D'Amato,49,7,14.285714285714285
@@ -175,6 +175,7 @@ Adalaide Byrd & Patricia Morse Jarman,Adalaide Byrd,Patricia Morse Jarman,33,3,9
 Rick Winter & Tony Weeks,Rick Winter,Tony Weeks,33,3,9.090909090909092
 Douglas Crosby & Tony Weeks,Douglas Crosby,Tony Weeks,45,4,8.88888888888889
 Ben Cartlidge & Mark Collett,Ben Cartlidge,Mark Collett,69,6,8.695652173913043
+Cezary Wojciechowski & Vito Paolillo,Cezary Wojciechowski,Vito Paolillo,35,3,8.571428571428571
 Dave Hagen & Marcos Rosales,Dave Hagen,Marcos Rosales,35,3,8.571428571428571
 Michael Bell & Tony Weeks,Michael Bell,Tony Weeks,120,10,8.333333333333332
 Ben Cartlidge & Maciej Motylewski,Ben Cartlidge,Maciej Motylewski,36,3,8.333333333333332
